@@ -139,7 +139,7 @@ if (oauth.wellKnownUrl) {
       ]);
       return {
         id: profile.sub,
-        name: profile.name || profile.email,
+        name: profile.name || profile.display_name || profile.email,
         email: profile.email,
         image: profile.picture,
         role: admin || firstUser ? "admin" : "user",
